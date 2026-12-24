@@ -23,13 +23,13 @@
 
 ## 📌 Pinned projects
 
-### 🎙️ [voice-handoff-ux-demo](https://github.com/<GITHUB_USERNAME>/voice-handoff-ux-demo)
+### 🎙️ [voice-handoff-ux-demo](https://github.com/davister05/voice-handoff-ux-demo)
 Clickable, mobile-first prototype of **direct voice-to-bot handoff**, plus my five product design critiques of AI assistant UX. Zero dependencies, runs in any browser.
 
-### 🏭 [lean-multi-agent-os](https://github.com/<GITHUB_USERNAME>/lean-multi-agent-os)
+### 🏭 [lean-multi-agent-os](https://github.com/davister05/lean-multi-agent-os)
 Open-source operating system for running a team of AI agents with **Lean manufacturing** practices: SQD daily standup, Andon Cord alerts, cross-verification, 7-day pilot rule, offline protocol, and 5S/TPM hygiene. Includes templates and a CLI that validates and appends log entries.
 
-### 📊 [ops-floor-toolkit](https://github.com/<GITHUB_USERNAME>/ops-floor-toolkit)
+### 📊 [ops-floor-toolkit](https://github.com/davister05/ops-floor-toolkit)
 Operations floor templates I built for shift leadership: shift rate & labor, Pareto & DPMO, metric bridge, CI wins log, and a staffing **what-if simulator**. Includes a zero-dependency browser demo with the same logic.
 
 ---
@@ -46,5 +46,5 @@ Operations floor templates I built for shift leadership: shift rate & labor, Par
 ## 🔗 Links
 
 - **Contra portfolio:** [contra.com/terry_davis_as42l2tr](https://contra.com/terry_davis_as42l2tr)
-- **Voice handoff demo (live):** [https://<GITHUB_USERNAME>.github.io/voice-handoff-ux-demo/](https://<GITHUB_USERNAME>.github.io/voice-handoff-ux-demo/)
-- **Ops floor demo (live):** [https://<GITHUB_USERNAME>.github.io/ops-floor-toolkit/](https://<GITHUB_USERNAME>.github.io/ops-floor-toolkit/)
+- **Voice handoff demo (live):** [https://davister05.github.io/voice-handoff-ux-demo/](https://davister05.github.io/voice-handoff-ux-demo/)
+- **Ops floor demo (live):** [https://davister05.github.io/ops-floor-toolkit/](https://davister05.github.io/ops-floor-toolkit/)
